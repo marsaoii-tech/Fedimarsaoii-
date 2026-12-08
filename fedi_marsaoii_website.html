@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="الموقع الشخصي لفادي مرصاوي ومشروع كتابه.">
+  <meta name="theme-color" content="#101010">
+  <title>FEDI MARSAOII | الموقع الشخصي</title>
+  <style>
+    :root{--bg:#101010;--panel:#191919;--panel2:#202020;--text:#f4f1ed;--muted:#aaa39c;--red:#c52d35;--line:#34302e;--gold:#c8a36a}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;line-height:1.9}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1100px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:5;background:#101010ed;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+    nav{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:70px}
+    .brand{font-family:Arial,sans-serif;font-weight:800;letter-spacing:2px;font-size:17px}
+    .brand span{color:var(--red)}
+    .links{display:flex;gap:22px;flex-wrap:wrap;font-size:14px;color:#d0cbc5}
+    .links a:hover{color:var(--gold)}
+    .hero{min-height:620px;display:grid;align-items:center;padding:80px 0 70px;position:relative;overflow:hidden}
+    .hero:before{content:"";position:absolute;width:480px;height:480px;border:1px solid #6c2529;border-radius:50%;left:-180px;top:50px;box-shadow:0 0 0 45px #7e20200a,0 0 0 95px #7e202008}
+    .eyebrow{color:var(--gold);font-size:13px;letter-spacing:2px}
+    h1{font-size:clamp(34px,6vw,66px);line-height:1.35;margin:18px 0;max-width:850px}
+    h1 em{font-style:normal;color:var(--red)}
+    .intro{max-width:690px;color:#c2bbb4;font-size:18px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-block;padding:11px 22px;border:1px solid var(--red);border-radius:5px;background:var(--red);font-weight:bold}
+    .btn.alt{background:transparent;border-color:#5b514a;color:#eee}
+    section{padding:75px 0;border-top:1px solid var(--line)}
+    .section-kicker{color:var(--gold);font-size:12px;letter-spacing:1.5px}
+    h2{font-size:clamp(26px,4vw,38px);margin:7px 0 25px}
+    .about-grid,.book-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+    .card{background:linear-gradient(145deg,var(--panel),#151515);border:1px solid var(--line);border-radius:10px;padding:25px}
+    .muted{color:var(--muted)}
+    .quote{border-right:3px solid var(--red);padding:12px 20px;color:#e8ded3;font-size:20px}
+    .book-cover{min-height:390px;background:linear-gradient(145deg,#242020,#0b0b0b 70%);border:1px solid #503033;border-radius:8px;padding:35px 26px;display:flex;flex-direction:column;justify-content:space-between;text-align:center;box-shadow:0 20px 60px #0008}
+    .book-cover .small{color:var(--gold);font-size:12px;letter-spacing:2px}
+    .book-cover h3{font-size:clamp(25px,4vw,39px);line-height:1.6;margin:24px 0}
+    .book-cover .author{font-family:Arial,sans-serif;letter-spacing:2px;font-weight:bold}
+    .chapters{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .chapter{padding:17px 20px;border:1px solid var(--line);border-radius:7px;background:var(--panel)}
+    .chapter b{color:var(--red);margin-left:8px}
+    .chapter small{display:block;color:var(--muted);margin-top:4px}
+    .ideas{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .ideas .card h3{margin-top:0}
+    footer{padding:30px 0;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+    .footer-row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    @media(max-width:720px){
+      nav{align-items:flex-start;padding:16px 0;flex-direction:column}
+      .links{gap:13px}
+      .hero{min-height:560px;padding:65px 0}
+      .about-grid,.book-grid{grid-template-columns:1fr}
+      .chapters{grid-template-columns:1fr}
+      .ideas{grid-template-columns:1fr}
+      .book-cover{min-height:340px}
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#home">FEDI <span>MARSAOII</span></a>
+      <div class="links">
+        <a href="#about">عن الكاتب</a>
+        <a href="#book">الكتاب</a>
+        <a href="#chapters">الفصول</a>
+        <a href="#ideas">أفكار ومقالات</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home" style="border:0">
+    <div class="wrap">
+      <div class="eyebrow">الموقع الشخصي • FEDI MARSAOII</div>
+      <h1>هذه قصتي،<br><em>وهذه رحلتي لإثبات نفسي.</em></h1>
+      <p class="intro">مساحة شخصية أدوّن فيها أفكاري وتجربتي وطموحاتي، وأوثّق من خلالها رحلة البحث عن الاستقرار وصناعة مستقبل أفضل.</p>
+      <div class="actions">
+        <a class="btn" href="#book">اكتشف الكتاب</a>
+        <a class="btn alt" href="#about">تعرّف عليّ</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about-grid">
+      <div>
+        <div class="section-kicker">01 / عن الكاتب</div>
+        <h2>من أنا؟</h2>
+        <p>أنا فادي مرصاوي. أصف نفسي بالهدوء والطموح والاستمرارية. لا أقدّم نفسي كشخص كامل، بل كإنسان ما زال يتعلّم ويعيد التفكير ويبحث عن طريقه.</p>
+        <p class="muted">هذا الموقع مساحة لتوثيق الأفكار والتجارب والطموحات كما هي، دون ادّعاء الوصول إلى النهاية.</p>
+      </div>
+      <div class="card">
+        <div class="quote">«هذه ليست قصة شخص وصل إلى النهاية، بل قصة شخص لا يزال في بداية الطريق.»</div>
+        <p class="muted" style="margin-bottom:0">من مقدمة مشروع الكتاب</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="book">
+    <div class="wrap book-grid">
+      <div class="book-cover">
+        <div class="small">سيرة ذاتية • نقد اجتماعي وسياسي</div>
+        <h3>مراهق يحاول إثبات نفسه في عالم موحش وبلد غارق في فساد سياسي</h3>
+        <div class="author">FEDI MARSAOII</div>
+      </div>
+      <div>
+        <div class="section-kicker">02 / مشروع الكتاب</div>
+        <h2>كتاب لم تُكتب نهايته بعد</h2>
+        <p>يمزج هذا المشروع بين السيرة الشخصية والتأمل في المجتمع والسياسة. يتناول الطموح والخذلان والثقة والبحث عن الاستقرار، إلى جانب الأسئلة المتعلقة بالفرص والفساد ومستقبل الشباب.</p>
+        <p class="muted">الكتاب قيد الكتابة. ستُضاف الفصول هنا بعد مراجعتها واعتمادها.</p>
+        <a class="btn alt" href="#chapters">عرض مخطط الفصول</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="chapters">
+    <div class="wrap">
+      <div class="section-kicker">03 / فهرس الكتاب</div>
+      <h2>الفصول</h2>
+      <div class="chapters">
+        <div class="chapter"><b>01</b> من أنا؟ <small>مسودة أولى قيد المراجعة</small></div>
+        <div class="chapter"><b>02</b> طفولة لم تكن عادية <small>قريباً</small></div>
+        <div class="chapter"><b>03</b> تجارب صنعت شخصيتي <small>قريباً</small></div>
+        <div class="chapter"><b>04</b> الثقة والخذلان <small>قريباً</small></div>
+        <div class="chapter"><b>05</b> مجتمع يحكم على المظاهر <small>قريباً</small></div>
+        <div class="chapter"><b>06</b> الشباب بين الأحلام والواقع <small>قريباً</small></div>
+        <div class="chapter"><b>07</b> الفساد السياسي وثمنه على المواطن <small>قريباً</small></div>
+        <div class="chapter"><b>08</b> الاستقلال وراحة البال <small>قريباً</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ideas">
+    <div class="wrap">
+      <div class="section-kicker">04 / مساحة الأفكار</div>
+      <h2>أفكار أريد مناقشتها</h2>
+      <div class="ideas">
+        <div class="card"><h3>الطموح</h3><p class="muted">كيف يحافظ الإنسان على أهدافه وسط واقع صعب؟</p></div>
+        <div class="card"><h3>المجتمع</h3><p class="muted">كيف تؤثر نظرة المجتمع والفرص المتاحة في الشباب؟</p></div>
+        <div class="card"><h3>المسؤولية</h3><p class="muted">كيف نناقش الفساد والسياسة بوضوح ونقد مبني على الوقائع؟</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-row">
+    <span>© FEDI MARSAOII</span>
+    <span>رحلة لم تنتهِ بعد</span>
+  </div>
+</footer>
+</body>
+</html>
